@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/4a1fb3ed1fa14d778ec16bcd94fbf256/artifacts
+end_time: 1748537656173
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 4a1fb3ed1fa14d778ec16bcd94fbf256
+run_name: carefree-pig-407
+run_uuid: 4a1fb3ed1fa14d778ec16bcd94fbf256
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748537656156
+status: 3
+tags: []
+user_id: mahi
