@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/44eb843117b0435bb913fdef2ef32a07/artifacts
+end_time: 1748538988949
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 44eb843117b0435bb913fdef2ef32a07
+run_name: handsome-crow-987
+run_uuid: 44eb843117b0435bb913fdef2ef32a07
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748538988927
+status: 4
+tags: []
+user_id: mahi

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/729988192004830875/c2baff2d4d85429dae57a6c8fd4975bd/artifacts
+end_time: 1748623965078
+entry_point_name: ''
+experiment_id: '729988192004830875'
+lifecycle_stage: active
+run_id: c2baff2d4d85429dae57a6c8fd4975bd
+run_name: enthused-mouse-875
+run_uuid: c2baff2d4d85429dae57a6c8fd4975bd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748623962223
+status: 3
+tags: []
+user_id: mahi

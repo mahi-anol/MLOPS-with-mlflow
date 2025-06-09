@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/729988192004830875/448abd416c0045b1878f9ea86b9131dc/artifacts
+end_time: 1748623613076
+entry_point_name: ''
+experiment_id: '729988192004830875'
+lifecycle_stage: active
+run_id: 448abd416c0045b1878f9ea86b9131dc
+run_name: dazzling-robin-335
+run_uuid: 448abd416c0045b1878f9ea86b9131dc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748623609901
+status: 3
+tags: []
+user_id: mahi

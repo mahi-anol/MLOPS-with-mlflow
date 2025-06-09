@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/f735773ea65b4f0e90951c116bfb9556/artifacts
+end_time: 1748539152768
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: f735773ea65b4f0e90951c116bfb9556
+run_name: illustrious-lynx-209
+run_uuid: f735773ea65b4f0e90951c116bfb9556
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748539152592
+status: 4
+tags: []
+user_id: mahi

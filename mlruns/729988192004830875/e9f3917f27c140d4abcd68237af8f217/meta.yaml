@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/729988192004830875/e9f3917f27c140d4abcd68237af8f217/artifacts
+end_time: 1748623193659
+entry_point_name: ''
+experiment_id: '729988192004830875'
+lifecycle_stage: active
+run_id: e9f3917f27c140d4abcd68237af8f217
+run_name: treasured-stoat-750
+run_uuid: e9f3917f27c140d4abcd68237af8f217
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748623193487
+status: 3
+tags: []
+user_id: mahi

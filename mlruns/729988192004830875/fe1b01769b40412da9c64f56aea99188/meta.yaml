@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/729988192004830875/fe1b01769b40412da9c64f56aea99188/artifacts
+end_time: 1748624165686
+entry_point_name: ''
+experiment_id: '729988192004830875'
+lifecycle_stage: active
+run_id: fe1b01769b40412da9c64f56aea99188
+run_name: abrasive-turtle-176
+run_uuid: fe1b01769b40412da9c64f56aea99188
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748624162726
+status: 3
+tags: []
+user_id: mahi

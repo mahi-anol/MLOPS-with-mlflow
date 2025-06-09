@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/714063271056419765/8c65e4aa36894607ac004c099572ea00/artifacts
+end_time: 1748623133562
+entry_point_name: ''
+experiment_id: '714063271056419765'
+lifecycle_stage: active
+run_id: 8c65e4aa36894607ac004c099572ea00
+run_name: amazing-conch-27
+run_uuid: 8c65e4aa36894607ac004c099572ea00
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748623133419
+status: 3
+tags: []
+user_id: mahi

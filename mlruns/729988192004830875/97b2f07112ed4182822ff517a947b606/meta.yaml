@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/729988192004830875/97b2f07112ed4182822ff517a947b606/artifacts
+end_time: 1748624129015
+entry_point_name: ''
+experiment_id: '729988192004830875'
+lifecycle_stage: active
+run_id: 97b2f07112ed4182822ff517a947b606
+run_name: languid-fawn-917
+run_uuid: 97b2f07112ed4182822ff517a947b606
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748624128783
+status: 4
+tags: []
+user_id: mahi
