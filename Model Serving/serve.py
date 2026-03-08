@@ -9,6 +9,7 @@ import numpy as np
 app=FastAPI(title="Random Forest wine quality",description="Wine pred",version="1.0.0")
 
 mlflow.set_tracking_uri("http://localhost:5000")
+# @alias in the end we can use @production @dev @ staging alias.....staging is getting deprecated in mlflow
 
 model_uri="models:/WineQuality-RandomForest-Model@winner"
 
